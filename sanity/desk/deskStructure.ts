@@ -1,5 +1,5 @@
 import { StructureBuilder } from 'sanity/desk';
-import { FaUser, FaBriefcase, FaCode, FaNewspaper, FaEnvelope, FaFileAlt } from 'react-icons/fa';
+import { FaUser, FaBriefcase, FaCode, FaNewspaper, FaEnvelope, FaFileAlt, FaClock } from 'react-icons/fa';
 
 export const deskStructure = (S: StructureBuilder) => 
   S.list()
@@ -70,6 +70,17 @@ export const deskStructure = (S: StructureBuilder) =>
             .filter('_type == "service"')
             .defaultOrdering([{field: 'order', direction: 'asc'}])
         ),
+
+      // Timeline
+      S.listItem()
+        .title('Timeline')
+        .icon(FaClock)
+        .child(
+          S.documentList()
+            .title('Timeline')
+            .filter('_type == "timeline"')
+            .defaultOrdering([{field: 'order', direction: 'asc'}])
+        ),
       
       // Documents
       S.listItem()
@@ -125,6 +136,7 @@ export const deskStructure = (S: StructureBuilder) =>
           'contact', 
           'project', 
           'service',
+          'timeline',
           'officialDocument',
           'post',
           'author'

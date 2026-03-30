@@ -7,5 +7,6 @@ import document from './document';
 import author from './author';
 import post from './post';
 import service from './service';
+import timeline from './timeline';
 
-export const schemaTypes = [about, project, contact, chatbot, document, author, post, service]; 
+export const schemaTypes = [about, project, contact, chatbot, document, author, post, service, timeline];
