@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
+import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaGithub, FaLinkedin, FaTwitter, FaPinterestP } from 'react-icons/fa';
 import CustomCursor from '@/components/ui/CustomCursor';
 import PageTransition from '@/components/ui/PageTransition';
 import Navbar from '@/components/layout/Navbar';
@@ -182,7 +182,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-lg font-medium">Location</h3>
-                  <p className="text-gray-400">Surat, Gujrat, India</p>
+                  <p className="text-gray-400">London, United Kingdom</p>
                 </div>
               </div>
               
@@ -193,7 +193,7 @@ export default function Contact() {
                 <div>
                   <h3 className="text-lg font-medium">Email</h3>
                   <a href="mailto:priyanshupatel1253@gmail.com" className="text-gray-400 hover:text-lime">
-                  priyanshupatel1253@gmail.com
+                  priyanshu.patel.mail@gmail.com
                   </a>
                 </div>
               </div>
@@ -205,7 +205,7 @@ export default function Contact() {
                 <div>
                   <h3 className="text-lg font-medium">Phone</h3>
                   <a href="tel:+91 7046503593" className="text-gray-400 hover:text-lime">
-                    +91 7046503593
+                    +44 07476551765
                   </a>
                 </div>
               </div>
@@ -215,7 +215,7 @@ export default function Contact() {
               <h2 className="text-3xl font-light mb-6">Connect <span className="text-lime">With Me</span></h2>
               <div className="flex space-x-4">
                 <motion.a
-                  href="https://github.com" 
+                  href="https://github.com/12princ" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:text-lime hover:bg-gray-800 transition-all"
@@ -224,7 +224,7 @@ export default function Contact() {
                   <FaGithub className="text-xl" />
                 </motion.a>
                 <motion.a
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/priyanshu-patel-techveda/" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:text-lime hover:bg-gray-800 transition-all"
@@ -233,13 +233,13 @@ export default function Contact() {
                   <FaLinkedin className="text-xl" />
                 </motion.a>
                 <motion.a
-                  href="https://twitter.com" 
+                  href="https://uk.pinterest.com/priyanshupatel1253/" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:text-lime hover:bg-gray-800 transition-all"
                   whileHover={{ y: -5 }}
                 >
-                  <FaTwitter className="text-xl" />
+                  <FaPinterestP className="text-xl" />
                 </motion.a>
               </div>
             </div>

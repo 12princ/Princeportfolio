@@ -82,15 +82,15 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-center">
                 <FaMapMarkerAlt className="text-lime mr-3" />
-                <span className="text-gray-400">Surat, Gujarat, India</span>
+                <span className="text-gray-400">London, United Kingdom</span>
               </li>
               <li className="flex items-center">
                 <FaPhone className="text-lime mr-3" />
-                <span className="text-gray-400">+91 7046503593</span>
+                <span className="text-gray-400">+44 07476551765</span>
               </li>
               <li className="flex items-center">
                 <FaEnvelope className="text-lime mr-3" />
-                <span className="text-gray-400">priyanshupatel1253@gmail.com</span>
+                <span className="text-gray-400">priyanshu.patel.mail@gmail.com </span>
               </li>
             </ul>
           </div>
